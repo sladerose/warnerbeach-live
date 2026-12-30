@@ -52,7 +52,9 @@ export default async function Home() {
                 >
                   <h3 className="font-semibold text-zinc-900">{section.title}</h3>
                   <p className="mt-1 text-sm text-zinc-600">{section.summary}</p>
-                  <p className="mt-3 text-xs font-medium text-zinc-500">Coming soon</p>
+                  {!section.published && (
+                    <p className="mt-3 text-xs font-medium text-zinc-500">Coming soon</p>
+                  )}
                 </Link>
               </li>
             ))}

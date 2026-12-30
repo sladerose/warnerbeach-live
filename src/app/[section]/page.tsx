@@ -5,7 +5,7 @@ import { PLANNED_SECTIONS } from "@/lib/town";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return PLANNED_SECTIONS.map((s) => ({ section: s.slug }));
+  return PLANNED_SECTIONS.filter((s) => !s.published).map((s) => ({ section: s.slug }));
 }
 
 function findSection(slug: string) {
