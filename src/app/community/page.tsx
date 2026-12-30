@@ -5,5 +5,5 @@ import { COMMUNITY_GROUPS } from "@/lib/community";
 export const metadata: Metadata = { title: "Community life | Warner Beach" };
 
 export default function CommunityPage() {
-  return <InfoPage title="Community life" intro="Schools, clubs and groups in and around Warner Beach." groups={COMMUNITY_GROUPS} />;
+  return <InfoPage title="Community life" intro="Schools, clubs, doctors and vets in and around Warner Beach." groups={COMMUNITY_GROUPS} />;
 }

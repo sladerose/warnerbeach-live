@@ -24,10 +24,56 @@ export const COMMUNITY_GROUPS: InfoGroup[] = [
     warning: "Swim only where lifeguards are on duty and flags are flying.",
     items: [
       { name: "Warnadoone Life Saving Club", note: "Baggies Beach, runs Nippers" },
-      { name: "Warnadoone Ski Boat Club", href: "https://warnadooneskiboatc.wixsite.com/website" },
+      { name: "Warnadoone Ski Boat Club", note: "Angling and ski boats, 031 916 4030", href: "https://warnadooneskiboatc.wixsite.com/website" },
       { name: "Amanzimtoti Canoe Club", note: "Based at Warner Beach" },
     ],
     source: profile,
+  },
+  {
+    title: "Doctors",
+    warning: "From a medical scheme's provider list. Phone before you visit.",
+    items: [
+      { name: "Dr A Neser", note: "Coastline House, 129 Kingsway, Warner Beach", value: "031 942 6630" },
+      { name: "Dr N Joosub", note: "6 Sykes Road, Kingsburgh", value: "031 905 2272" },
+      { name: "Dr S Pillay", note: "Seadoone Medical Centre, Doonside", value: "031 903 8333" },
+      { name: "Dr S Govender", note: "Seadoone Mall, Doonside", value: "031 901 0113" },
+    ],
+    source: {
+      label: "GEMS family practitioner list",
+      href: "https://www.gems.gov.za/-/media/Healthcare-Providers-PDFS/Network-of-healthcare-providers-pdfs-monthly-update/Primary-healthcare/Family-Practitioner/REO/REO1_014KZN.ashx?la=en",
+    },
+  },
+  {
+    title: "Vets",
+    warning: "Phone before you visit. Some listings are several years old.",
+    items: [
+      { name: "Seadoone Veterinary Clinic", note: "76 School Road, Doon Heights", value: "031 903 3664" },
+      { name: "Athlone Park Vet Clinic", note: "657 Kingsway, listed in 2022", value: "031 904 3951" },
+      { name: "Amanzimtoti Veterinary Clinic", note: "5 Kort Street, by appointment", value: "031 903 4635" },
+    ],
+    source: { label: "Seadoone", href: "https://seadoonevet.co.za/" },
+    also: [
+      { label: "Medpages", href: "https://www.medpages.info/sf/index.php?page=organisation&orgcode=361345" },
+      { label: "Petz", href: "https://www.petz.co.za/vet-directory/1644/amanzimtoti-veterinary-clinic/" },
+    ],
+  },
+  {
+    title: "Running and athletics",
+    warning: "Times can change. Confirm with the club.",
+    items: [
+      { name: "Amanzimtoti Athletics Club", note: "Hutchison Park, Wednesday time trials", href: "https://totiac.com/" },
+      {
+        name: "Warners Social Striders",
+        note: "Radbourne Road, Monday, Tuesday and Thursday at 17:15",
+        href: "https://runclubnearme.co.za/clubs/warners-social-striders",
+      },
+      { name: "Amanzimtoti parkrun", note: "Saturdays at 08:00", href: "https://www.parkrun.co.za/amanzimtoti/" },
+    ],
+    source: { label: "Amanzimtoti Athletics Club", href: "https://totiac.com/" },
+    also: [
+      { label: "Run Club Near Me", href: "https://runclubnearme.co.za/clubs/warners-social-striders" },
+      { label: "parkrun", href: "https://www.parkrun.co.za/amanzimtoti/" },
+    ],
   },
   {
     title: "Animals",

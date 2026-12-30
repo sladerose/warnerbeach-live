@@ -10,6 +10,7 @@ export interface InfoGroup {
   warning?: string;
   items: InfoItem[];
   source: { label: string; href: string };
+  also?: { label: string; href: string }[];
 }
 
 const tel = (number: string) => `tel:${number.replace(/\s/g, "")}`;
@@ -79,6 +80,14 @@ export function InfoPage({
               <a href={group.source.href} target="_blank" rel="noreferrer" className="underline">
                 {group.source.label}
               </a>
+              {group.also?.map((other) => (
+                <span key={other.href}>
+                  ,{" "}
+                  <a href={other.href} target="_blank" rel="noreferrer" className="underline">
+                    {other.label}
+                  </a>
+                </span>
+              ))}
               , checked 30 December 2026.
             </p>
           </section>

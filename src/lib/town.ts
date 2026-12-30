@@ -21,6 +21,6 @@ export const PLANNED_SECTIONS = [
     slug: "community",
     navLabel: "Community",
     title: "Community life",
-    summary: "Events, clubs, schools, sport, beaches and tides.",
+    summary: "Clubs, schools, sport, doctors and vets.",
   },
 ];
