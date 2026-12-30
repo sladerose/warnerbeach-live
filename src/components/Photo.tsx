@@ -25,7 +25,7 @@ export function Photo({
     <>
       <Image src={photo.src} alt={photo.alt} fill sizes={sizes} preload={preload} className="object-cover" />
       {photo.credit && (
-        <span className="absolute right-3 top-3 rounded-full bg-ink/70 px-3 py-1 text-xs text-white">
+        <span className="absolute left-3 top-3 rounded-full bg-ink/70 px-3 py-1 text-xs text-white">
           {photo.credit}
         </span>
       )}

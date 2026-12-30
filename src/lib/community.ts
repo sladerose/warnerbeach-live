@@ -30,12 +30,6 @@ export const COMMUNITY_GROUPS: InfoGroup[] = [
     source: profile,
   },
   {
-    title: "Places of worship",
-    warning: listed,
-    items: [{ name: "St Mary's Church", note: "Warner Beach" }],
-    source: { label: "Wikipedia", href: "https://en.wikipedia.org/wiki/Warner_Beach" },
-  },
-  {
     title: "Animals",
     warning: "Reported in 2019. Phone before you visit.",
     items: [{ name: "Toti SPCA thrift shop", note: "115 Kingsway", value: "031 904 2424" }],

@@ -43,10 +43,10 @@ export default async function Home() {
         </ul>
       )}
 
-      <header className="relative flex min-h-[26rem] flex-col justify-end overflow-hidden rounded-3xl lg:min-h-[32rem]">
+      <header className="relative flex min-h-[26rem] flex-col justify-end overflow-hidden rounded-3xl lg:min-h-[36rem]">
         <Photo photo={PHOTOS.hero} sizes="100vw" preload />
-        <div className="relative on-dark bg-linear-to-t from-ink via-ink/85 via-70% to-transparent px-5 pb-6 pt-24 text-white sm:px-10 sm:pb-10">
-          <h1 className="text-4xl font-bold tracking-tight sm:text-6xl">Welcome to Warner Beach</h1>
+        <div className="relative on-dark bg-linear-to-t from-ink/90 via-ink/60 via-60% to-transparent px-5 pb-6 pt-24 text-white sm:px-10 sm:pb-10">
+          <h1 className="text-4xl font-bold tracking-tight drop-shadow-md sm:text-6xl">Welcome to Warner Beach</h1>
           <p className="mt-3 max-w-xl text-base sm:text-lg">
             Our town square by the sea. Find help, hear the news and lend a neighbour a hand.
           </p>
@@ -99,7 +99,7 @@ export default async function Home() {
         <h2 id="explore-heading" className={HEADING}>
           Explore the town
         </h2>
-        <ul className="mt-4 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <ul className="mt-4 grid gap-4 sm:grid-cols-3">
           {PLANNED_SECTIONS.map((section) => (
             <li key={section.slug}>
               <Link
@@ -109,15 +109,12 @@ export default async function Home() {
                 <div className="relative aspect-[3/2]">
                   <Photo
                     photo={PHOTOS[section.slug]}
-                    sizes="(min-width: 80rem) 25vw, (min-width: 40rem) 50vw, 100vw"
+                    sizes="(min-width: 40rem) 33vw, 100vw"
                   />
                 </div>
                 <div className="p-5">
                   <h3 className="text-lg font-semibold text-ink">{section.title}</h3>
                   <p className="mt-1 text-sm text-muted">{section.summary}</p>
-                  {!section.published && (
-                    <p className="mt-3 text-xs font-semibold text-coral">Coming soon</p>
-                  )}
                 </div>
               </Link>
             </li>
@@ -157,7 +154,7 @@ export default async function Home() {
                 ))}
               </ul>
               <Link href="/community" className={MORE_LINK}>
-                Schools, churches and more
+                Schools and more
                 <ArrowRight weight="bold" className="size-4" />
               </Link>
             </div>
