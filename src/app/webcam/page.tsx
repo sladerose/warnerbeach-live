@@ -13,7 +13,7 @@ export default function WebcamPage() {
     <main className="flex-1 bg-sand px-4 py-8 sm:px-8 sm:py-12">
       <h1 className="text-3xl font-semibold tracking-tight text-ink">Webcams</h1>
       <p className="mt-1 text-muted">
-        Beach cameras along the coast. None of them shows Warner Beach yet.
+        Surf cameras in KwaZulu-Natal. None of them shows Warner Beach yet.
       </p>
 
       <CamGrid>

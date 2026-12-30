@@ -131,7 +131,7 @@ export default async function Home() {
             <Webcam />
           </div>
           <Link href="/webcam" className={MORE_LINK}>
-            More coastal cameras
+            More KZN cameras
             <ArrowRight weight="bold" className="size-4" />
           </Link>
         </section>
