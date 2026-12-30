@@ -22,9 +22,9 @@ export const COUNCIL_GROUPS: InfoGroup[] = [
     title: "Report a fault",
     items: [
       { name: "Online fault reporting", note: "Water and refuse", href: "https://ethekwinifaults.durban.gov.za" },
-      { name: "Electricity by WhatsApp", value: "064 761 7930" },
+      { name: "Electricity by WhatsApp", value: "064 761 7930", whatsapp: true },
       { name: "Electricity by email", value: "Email", href: "mailto:electricity.faults@durban.gov.za" },
-      { name: "Water by WhatsApp", value: "073 148 3477" },
+      { name: "Water by WhatsApp", value: "073 148 3477", whatsapp: true },
       { name: "Refuse, bins and dumping", value: "031 311 8804" },
     ],
     source: { label: "eThekwini Municipality", href: `${CITY}/report-a-problem` },
@@ -41,7 +41,7 @@ export const COUNCIL_GROUPS: InfoGroup[] = [
   {
     title: "Accounts and licences",
     items: [
-      { name: "Billing and meter readings", note: "WhatsApp", value: "064 761 7930" },
+      { name: "Billing and meter readings", note: "WhatsApp", value: "064 761 7930", whatsapp: true },
       { name: "Online services", href: "https://eservices.durban.gov.za" },
       { name: "Driver licence bookings, Winklespruit", value: "031 322 9373" },
       { name: "Driver licence enquiries", value: "031 916 5581" },

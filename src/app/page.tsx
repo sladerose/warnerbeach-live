@@ -13,8 +13,9 @@ export const revalidate = 0;
 
 const BUTTON = "inline-flex min-h-12 items-center gap-2 rounded-full px-5 text-sm font-semibold";
 const CARD = "rounded-3xl border border-line bg-white shadow-sm";
-const HEADING = "text-2xl font-semibold text-ink";
-const MORE_LINK = "inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-ocean hover:underline";
+const HEADING = "text-2xl font-bold text-ink";
+const MORE_LINK =
+  "inline-flex min-h-11 items-center gap-2 rounded-full border-2 border-ocean px-4 text-sm font-bold text-ocean hover:bg-ocean-tint";
 
 const surfAndSport = COMMUNITY_GROUPS.find((g) => g.title === "Surf, sea and sport");
 
@@ -48,7 +49,7 @@ export default async function Home() {
         <div className="relative on-dark bg-linear-to-t from-ink/90 via-ink/60 via-60% to-transparent px-5 pb-6 pt-24 text-white sm:px-10 sm:pb-10">
           <h1 className="text-4xl font-bold tracking-tight drop-shadow-md sm:text-6xl">Welcome to Warner Beach</h1>
           <p className="mt-3 max-w-xl text-base sm:text-lg">
-            Our town square by the sea. Find help, hear the news and lend a neighbour a hand.
+            Local news, emergency numbers and neighbourhood reports, all in one place.
           </p>
           <div className="mt-5 flex flex-wrap gap-3">
             <Link href="/live?report=1" className={`${BUTTON} bg-coral text-white hover:bg-coral-deep`}>
@@ -89,7 +90,7 @@ export default async function Home() {
             ))}
           </ul>
         )}
-        <Link href="/live" className={`${MORE_LINK} mt-2`}>
+        <Link href="/live" className={`${MORE_LINK} mt-3`}>
           See everything on the map
           <ArrowRight weight="bold" className="size-4" />
         </Link>
@@ -113,8 +114,12 @@ export default async function Home() {
                   />
                 </div>
                 <div className="p-5">
-                  <h3 className="text-lg font-semibold text-ink">{section.title}</h3>
+                  <h3 className="text-xl font-bold text-ink">{section.title}</h3>
                   <p className="mt-1 text-sm text-muted">{section.summary}</p>
+                  <span className={`${MORE_LINK} mt-3`}>
+                    View
+                    <ArrowRight weight="bold" className="size-4" />
+                  </span>
                 </div>
               </Link>
             </li>
@@ -130,7 +135,7 @@ export default async function Home() {
           <div className="mt-4">
             <Webcam />
           </div>
-          <Link href="/webcam" className={MORE_LINK}>
+          <Link href="/webcam" className={`${MORE_LINK} mt-3`}>
             More KZN cameras
             <ArrowRight weight="bold" className="size-4" />
           </Link>
@@ -148,7 +153,7 @@ export default async function Home() {
               <ul className="mt-2 divide-y divide-line">
                 {surfAndSport.items.map((item) => (
                   <li key={item.name} className="py-3">
-                    <p className="font-semibold text-ink">{item.name}</p>
+                    <p className="text-lg font-bold text-ink">{item.name}</p>
                     {item.note && <p className="text-sm text-muted">{item.note}</p>}
                   </li>
                 ))}

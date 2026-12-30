@@ -30,7 +30,7 @@ export const CONTACT_GROUPS: InfoGroup[] = [
     source: { label: "eThekwini Municipality", href: "https://www.durban.gov.za/page/electricity" },
     items: [
       { name: "Contact centre", value: "080 311 1111", note: "Toll free" },
-      { name: "WhatsApp", value: "064 761 7930" },
+      { name: "WhatsApp", value: "064 761 7930", whatsapp: true },
     ],
   },
   {
@@ -41,7 +41,7 @@ export const CONTACT_GROUPS: InfoGroup[] = [
     },
     items: [
       { name: "Call centre", value: "080 131 3013" },
-      { name: "WhatsApp", value: "073 148 3477" },
+      { name: "WhatsApp", value: "073 148 3477", whatsapp: true },
     ],
   },
   {

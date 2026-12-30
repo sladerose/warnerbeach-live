@@ -35,7 +35,7 @@ const TABS = [
 // Everything that has no tab of its own.
 const MORE = [NEWS, WEBCAMS, ...SECTIONS.filter((s) => s.href !== "/emergency")];
 
-const TAB = "flex h-16 w-full flex-col items-center justify-center gap-1 text-xs font-medium";
+const TAB = "flex h-16 w-full flex-col items-center justify-center gap-1 text-xs font-bold";
 
 export function SiteNav() {
   const pathname = usePathname();
@@ -65,8 +65,8 @@ export function SiteNav() {
                 <Link
                   href={link.href}
                   aria-current={current ? "page" : undefined}
-                  className={`flex min-h-11 items-center rounded-full px-3.5 text-sm font-medium ${
-                    current ? "bg-ocean-tint text-ocean" : "text-muted hover:bg-sand-deep"
+                  className={`flex min-h-11 items-center rounded-full px-3.5 text-sm font-bold ${
+                    current ? "bg-ocean text-white" : "text-ink hover:bg-sand-deep"
                   }`}
                 >
                   {link.label}

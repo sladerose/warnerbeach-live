@@ -24,7 +24,7 @@ export const COMMUNITY_GROUPS: InfoGroup[] = [
     warning: "Swim only where lifeguards are on duty and flags are flying.",
     items: [
       { name: "Warnadoone Life Saving Club", note: "Baggies Beach, runs Nippers" },
-      { name: "Warnadoone Ski Boat Club", note: "Angling and ski boats, 031 916 4030", href: "https://warnadooneskiboatc.wixsite.com/website" },
+      { name: "Warnadoone Ski Boat Club", note: "Angling and ski boats", value: "031 916 4030", href: "https://warnadooneskiboatc.wixsite.com/website" },
       { name: "Amanzimtoti Canoe Club", note: "Based at Warner Beach" },
     ],
     source: profile,

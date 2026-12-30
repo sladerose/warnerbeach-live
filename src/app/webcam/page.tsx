@@ -6,12 +6,12 @@ import { CAMS } from "@/lib/webcams";
 export const metadata: Metadata = { title: "Webcams | Warner Beach" };
 
 const CAPTION = "mt-2 text-sm text-muted";
-const SOURCE = "font-medium text-ocean underline";
+const SOURCE = "inline-flex min-h-11 items-center font-bold text-ocean underline underline-offset-4";
 
 export default function WebcamPage() {
   return (
     <main className="flex-1 bg-sand px-4 py-8 sm:px-8 sm:py-12">
-      <h1 className="text-3xl font-semibold tracking-tight text-ink">Webcams</h1>
+      <h1 className="text-4xl font-bold tracking-tight text-ink">Webcams</h1>
       <p className="mt-1 text-muted">
         Surf cameras in KwaZulu-Natal. None of them shows Warner Beach yet.
       </p>
