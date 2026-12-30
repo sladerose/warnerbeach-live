@@ -90,7 +90,7 @@ export function FeedApp({ initialReports }: { initialReports: Report[] }) {
   );
 
   return (
-    <div className="fixed inset-0 overflow-hidden bg-zinc-50">
+    <div className="fixed inset-x-0 bottom-0 top-14 overflow-hidden bg-zinc-50">
       <div className="absolute inset-0">
         <FeedMap
           reports={filtered}
