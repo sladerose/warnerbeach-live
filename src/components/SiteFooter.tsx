@@ -6,6 +6,7 @@ import { PLANNED_SECTIONS } from "@/lib/town";
 
 const LINKS = [
   { href: "/live", label: "Live map" },
+  { href: "/news", label: "Newsroom" },
   { href: "/webcam", label: "Webcams" },
   ...PLANNED_SECTIONS.map((s) => ({ href: `/${s.slug}`, label: s.navLabel })),
 ];

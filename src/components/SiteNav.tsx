@@ -13,12 +13,14 @@ import {
 } from "@phosphor-icons/react";
 import { PLANNED_SECTIONS } from "@/lib/town";
 
+const NEWS = { href: "/news", label: "Newsroom" };
 const WEBCAMS = { href: "/webcam", label: "Webcams" };
 const SECTIONS = PLANNED_SECTIONS.map((s) => ({ href: `/${s.slug}`, label: s.navLabel }));
 
 const LINKS = [
   { href: "/", label: "Home" },
   { href: "/live", label: "Live map" },
+  NEWS,
   WEBCAMS,
   ...SECTIONS,
 ];
@@ -31,7 +33,7 @@ const TABS = [
 ];
 
 // Everything that has no tab of its own.
-const MORE = [WEBCAMS, ...SECTIONS.filter((s) => s.href !== "/emergency")];
+const MORE = [NEWS, WEBCAMS, ...SECTIONS.filter((s) => s.href !== "/emergency")];
 
 const TAB = "flex h-16 w-full flex-col items-center justify-center gap-1 text-xs font-medium";
 
