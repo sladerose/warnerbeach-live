@@ -57,10 +57,10 @@ export function ReportCard({
           onSelect();
         }
       }}
-      className={`w-full rounded-xl border p-4 text-left transition-colors ${
+      className={`w-full rounded-2xl border p-4 text-left transition-colors ${
         active
-          ? "border-blue-400 bg-blue-50"
-          : "border-zinc-200 bg-white hover:border-zinc-300"
+          ? "border-ocean bg-ocean-tint"
+          : "border-line bg-white hover:border-ocean/40"
       }`}
     >
       <div className="flex items-start justify-between gap-3">
@@ -77,24 +77,24 @@ export function ReportCard({
             </span>
           )}
         </div>
-        <time className="shrink-0 text-xs text-zinc-500">
+        <time className="shrink-0 text-xs text-muted">
           {formatDistanceToNow(new Date(report.occurred_at), { addSuffix: true })}
         </time>
       </div>
 
-      <h3 className="mt-2 text-base font-semibold text-zinc-900">
+      <h3 className="mt-2 text-base font-semibold text-ink">
         {report.title}
       </h3>
 
       {report.description && (
-        <p className="mt-1 line-clamp-2 text-sm text-zinc-600">
+        <p className="mt-1 line-clamp-2 text-sm text-muted">
           {report.description}
         </p>
       )}
 
       <div className="mt-3 flex items-center justify-between gap-2">
         {report.location_text ? (
-          <div className="flex min-w-0 items-center gap-1.5 text-sm text-zinc-500">
+          <div className="flex min-w-0 items-center gap-1.5 text-sm text-muted">
             <MapPin className="size-4 shrink-0" />
             <span className="truncate">{report.location_text}</span>
           </div>
@@ -107,7 +107,7 @@ export function ReportCard({
             type="button"
             onClick={markResolved}
             disabled={resolving}
-            className="flex shrink-0 items-center gap-1.5 rounded-full border border-zinc-200 bg-white px-2.5 py-1 text-xs font-medium text-zinc-600 hover:border-emerald-300 hover:text-emerald-700 disabled:opacity-60"
+            className="flex shrink-0 items-center gap-1.5 rounded-full border border-line bg-white px-2.5 py-1 text-xs font-medium text-muted hover:border-emerald-300 hover:text-emerald-700 disabled:opacity-60"
           >
             {resolving ? (
               <Spinner className="size-3.5 animate-spin" />

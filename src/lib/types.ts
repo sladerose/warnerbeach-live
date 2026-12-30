@@ -54,8 +54,8 @@ export const CATEGORY_META: Record<
   },
   other: {
     label: "Other",
-    badge: "bg-zinc-100 text-zinc-700",
-    dot: "bg-zinc-500",
+    badge: "bg-stone-100 text-stone-700",
+    dot: "bg-stone-500",
   },
 };
 

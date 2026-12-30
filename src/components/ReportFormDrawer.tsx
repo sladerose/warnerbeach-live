@@ -176,7 +176,7 @@ export function ReportFormDrawer({
       {open && (
         <>
           <motion.div
-            className="pointer-events-none fixed inset-0 z-40 bg-zinc-900/10"
+            className="pointer-events-none fixed inset-0 z-40 bg-ink/10"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -186,20 +186,20 @@ export function ReportFormDrawer({
             role="dialog"
             aria-modal="true"
             aria-label="Report something"
-            className="fixed inset-x-0 bottom-0 z-50 max-h-[90dvh] overflow-y-auto rounded-t-2xl border-t border-zinc-200 bg-white p-6 shadow-2xl sm:inset-x-auto sm:right-6 sm:top-1/2 sm:bottom-auto sm:w-full sm:max-w-md sm:-translate-y-1/2 sm:rounded-2xl sm:border"
+            className="fixed inset-x-0 bottom-0 z-50 max-h-[90dvh] overflow-y-auto rounded-t-2xl border-t border-line bg-white p-6 shadow-2xl sm:inset-x-auto sm:right-6 sm:top-1/2 sm:bottom-auto sm:w-full sm:max-w-md sm:-translate-y-1/2 sm:rounded-2xl sm:border"
             initial={reduceMotion ? { opacity: 0 } : { opacity: 0, y: 24, scale: 0.98 }}
             animate={reduceMotion ? { opacity: 1 } : { opacity: 1, y: 0, scale: 1 }}
             exit={reduceMotion ? { opacity: 0 } : { opacity: 0, y: 24, scale: 0.98 }}
             transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
           >
             <div className="mb-5 flex items-center justify-between">
-              <h2 className="text-lg font-semibold text-zinc-900">
+              <h2 className="text-lg font-semibold text-ink">
                 Report something
               </h2>
               <button
                 onClick={handleClose}
                 aria-label="Close"
-                className="flex size-11 items-center justify-center rounded-full text-zinc-500 hover:bg-zinc-100"
+                className="flex size-11 items-center justify-center rounded-full text-muted hover:bg-sand-deep"
               >
                 <X className="size-5" />
               </button>
@@ -207,7 +207,7 @@ export function ReportFormDrawer({
 
             <form onSubmit={handleSubmit} className="flex flex-col gap-4">
               <div>
-                <label className="mb-2 block text-sm font-medium text-zinc-700">
+                <label className="mb-2 block text-sm font-medium text-ink">
                   Category
                 </label>
                 <div
@@ -227,8 +227,8 @@ export function ReportFormDrawer({
                         onClick={() => setCategory(c)}
                         className={`flex min-h-11 items-center gap-1.5 rounded-full border px-3.5 py-2 text-sm font-medium transition-colors ${
                           isActive
-                            ? "border-transparent bg-zinc-900 text-zinc-50"
-                            : "border-zinc-200 bg-white text-zinc-600 hover:border-zinc-300"
+                            ? "border-transparent bg-ink text-sand"
+                            : "border-line bg-white text-muted hover:border-ocean/40"
                         }`}
                       >
                         <span className={`size-2 rounded-full ${meta.dot}`} />
@@ -240,7 +240,7 @@ export function ReportFormDrawer({
               </div>
 
               <div className="flex flex-col gap-1.5">
-                <label htmlFor="title" className="text-sm font-medium text-zinc-700">
+                <label htmlFor="title" className="text-sm font-medium text-ink">
                   Title
                 </label>
                 <input
@@ -250,13 +250,13 @@ export function ReportFormDrawer({
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
                   placeholder="Small dog missing near the lagoon"
-                  className="rounded-lg border border-zinc-200 bg-white px-3 py-2 text-sm text-zinc-900 placeholder:text-zinc-400 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/30"
+                  className="rounded-lg border border-line bg-white px-3 py-2 text-sm text-ink placeholder:text-muted/80 focus:border-ocean focus:outline-none focus:ring-2 focus:ring-ocean/30"
                 />
               </div>
 
               <div className="flex flex-col gap-1.5">
-                <label htmlFor="description" className="text-sm font-medium text-zinc-700">
-                  Details <span className="font-normal text-zinc-400">(optional)</span>
+                <label htmlFor="description" className="text-sm font-medium text-ink">
+                  Details <span className="font-normal text-muted">(optional)</span>
                 </label>
                 <textarea
                   id="description"
@@ -264,12 +264,12 @@ export function ReportFormDrawer({
                   value={description}
                   onChange={(e) => setDescription(e.target.value)}
                   placeholder="Brown and white spaniel, answers to Buddy, last seen near the tidal pool."
-                  className="resize-none rounded-lg border border-zinc-200 bg-white px-3 py-2 text-sm text-zinc-900 placeholder:text-zinc-400 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/30"
+                  className="resize-none rounded-lg border border-line bg-white px-3 py-2 text-sm text-ink placeholder:text-muted/80 focus:border-ocean focus:outline-none focus:ring-2 focus:ring-ocean/30"
                 />
               </div>
 
               <div className="flex flex-col gap-1.5">
-                <label htmlFor="location" className="text-sm font-medium text-zinc-700">
+                <label htmlFor="location" className="text-sm font-medium text-ink">
                   Location
                 </label>
                 <div className="flex gap-2">
@@ -278,13 +278,13 @@ export function ReportFormDrawer({
                     value={locationText}
                     onChange={(e) => setLocationText(e.target.value)}
                     placeholder="Optional label, e.g. near the tidal pool"
-                    className="min-w-0 flex-1 rounded-lg border border-zinc-200 bg-white px-3 py-2 text-sm text-zinc-900 placeholder:text-zinc-400 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/30"
+                    className="min-w-0 flex-1 rounded-lg border border-line bg-white px-3 py-2 text-sm text-ink placeholder:text-muted/80 focus:border-ocean focus:outline-none focus:ring-2 focus:ring-ocean/30"
                   />
                   <button
                     type="button"
                     onClick={useMyLocation}
                     aria-label="Use my current location"
-                    className="flex shrink-0 items-center justify-center rounded-lg border border-zinc-200 bg-white px-3 text-zinc-600 hover:border-zinc-300"
+                    className="flex shrink-0 items-center justify-center rounded-lg border border-line bg-white px-3 text-muted hover:border-ocean/40"
                   >
                     {locating ? (
                       <Spinner className="size-4 animate-spin" />
@@ -300,8 +300,8 @@ export function ReportFormDrawer({
                   aria-pressed={placingPin}
                   className={`flex items-center justify-center gap-1.5 rounded-lg border px-3 py-2 text-sm font-medium transition-colors ${
                     placingPin
-                      ? "border-blue-300 bg-blue-50 text-blue-700"
-                      : "border-zinc-200 bg-white text-zinc-600 hover:border-zinc-300"
+                      ? "border-ocean/40 bg-ocean-tint text-ocean"
+                      : "border-line bg-white text-muted hover:border-ocean/40"
                   }`}
                 >
                   <MapPinLine className="size-4" />
@@ -309,13 +309,13 @@ export function ReportFormDrawer({
                 </button>
 
                 {placingPin ? (
-                  <p className="text-xs text-blue-600">Click anywhere on the map to drop your pin.</p>
+                  <p className="text-xs text-ocean">Click anywhere on the map to drop your pin.</p>
                 ) : coords ? (
-                  <p className="text-xs text-emerald-600">
+                  <p className="text-xs text-emerald-700">
                     Pin dropped. Drag it on the map to adjust.
                   </p>
                 ) : (
-                  <p className="text-xs text-zinc-500">
+                  <p className="text-xs text-muted">
                     Use your current location, or drop a pin on the map.
                   </p>
                 )}
@@ -327,16 +327,16 @@ export function ReportFormDrawer({
                     setManualError(null);
                   }}
                   aria-pressed={manualEntryOpen}
-                  className="self-start text-xs font-medium text-zinc-500 underline decoration-dotted hover:text-zinc-700"
+                  className="self-start text-xs font-medium text-muted underline decoration-dotted hover:text-ink"
                 >
                   {manualEntryOpen ? "Cancel manual entry" : "Or enter coordinates manually"}
                 </button>
 
                 {manualEntryOpen && (
-                  <div className="flex flex-col gap-2 rounded-lg border border-zinc-200 bg-zinc-50 p-3">
+                  <div className="flex flex-col gap-2 rounded-lg border border-line bg-sand p-3">
                     <div className="flex gap-2">
                       <div className="flex flex-1 flex-col gap-1">
-                        <label htmlFor="manual-lat" className="text-xs font-medium text-zinc-600">
+                        <label htmlFor="manual-lat" className="text-xs font-medium text-muted">
                           Latitude
                         </label>
                         <input
@@ -346,11 +346,11 @@ export function ReportFormDrawer({
                           value={manualLat}
                           onChange={(e) => setManualLat(e.target.value)}
                           placeholder="-30.0825"
-                          className="rounded-lg border border-zinc-200 bg-white px-3 py-2 text-sm text-zinc-900 placeholder:text-zinc-400 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/30"
+                          className="rounded-lg border border-line bg-white px-3 py-2 text-sm text-ink placeholder:text-muted/80 focus:border-ocean focus:outline-none focus:ring-2 focus:ring-ocean/30"
                         />
                       </div>
                       <div className="flex flex-1 flex-col gap-1">
-                        <label htmlFor="manual-lng" className="text-xs font-medium text-zinc-600">
+                        <label htmlFor="manual-lng" className="text-xs font-medium text-muted">
                           Longitude
                         </label>
                         <input
@@ -360,7 +360,7 @@ export function ReportFormDrawer({
                           value={manualLng}
                           onChange={(e) => setManualLng(e.target.value)}
                           placeholder="30.8628"
-                          className="rounded-lg border border-zinc-200 bg-white px-3 py-2 text-sm text-zinc-900 placeholder:text-zinc-400 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/30"
+                          className="rounded-lg border border-line bg-white px-3 py-2 text-sm text-ink placeholder:text-muted/80 focus:border-ocean focus:outline-none focus:ring-2 focus:ring-ocean/30"
                         />
                       </div>
                     </div>
@@ -370,7 +370,7 @@ export function ReportFormDrawer({
                     <button
                       type="button"
                       onClick={applyManualCoords}
-                      className="rounded-lg bg-zinc-800 px-3 py-1.5 text-xs font-semibold text-white hover:bg-zinc-700"
+                      className="rounded-lg bg-ink px-3 py-1.5 text-xs font-semibold text-white hover:bg-ocean-deep"
                     >
                       Set pin
                     </button>
@@ -379,7 +379,7 @@ export function ReportFormDrawer({
               </div>
 
               <div className="flex flex-col gap-1.5">
-                <label htmlFor="occurred" className="text-sm font-medium text-zinc-700">
+                <label htmlFor="occurred" className="text-sm font-medium text-ink">
                   When
                 </label>
                 <input
@@ -388,20 +388,20 @@ export function ReportFormDrawer({
                   required
                   value={occurredAt}
                   onChange={(e) => setOccurredAt(e.target.value)}
-                  className="rounded-lg border border-zinc-200 bg-white px-3 py-2 text-sm text-zinc-900 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/30"
+                  className="rounded-lg border border-line bg-white px-3 py-2 text-sm text-ink focus:border-ocean focus:outline-none focus:ring-2 focus:ring-ocean/30"
                 />
               </div>
 
               <div className="flex flex-col gap-1.5">
-                <label htmlFor="contact" className="text-sm font-medium text-zinc-700">
-                  Contact <span className="font-normal text-zinc-400">(optional)</span>
+                <label htmlFor="contact" className="text-sm font-medium text-ink">
+                  Contact <span className="font-normal text-muted">(optional)</span>
                 </label>
                 <input
                   id="contact"
                   value={contactInfo}
                   onChange={(e) => setContactInfo(e.target.value)}
                   placeholder="WhatsApp 082 000 0000"
-                  className="rounded-lg border border-zinc-200 bg-white px-3 py-2 text-sm text-zinc-900 placeholder:text-zinc-400 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/30"
+                  className="rounded-lg border border-line bg-white px-3 py-2 text-sm text-ink placeholder:text-muted/80 focus:border-ocean focus:outline-none focus:ring-2 focus:ring-ocean/30"
                 />
               </div>
 
@@ -426,7 +426,7 @@ export function ReportFormDrawer({
               <button
                 type="submit"
                 disabled={submitting || !coords}
-                className="mt-1 flex items-center justify-center gap-2 rounded-full bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition-transform hover:bg-blue-500 active:scale-[0.98] disabled:opacity-60"
+                className="mt-1 flex items-center justify-center gap-2 rounded-full bg-coral px-5 py-2.5 text-sm font-semibold text-white transition-transform hover:bg-coral-deep active:scale-[0.98] disabled:opacity-60"
               >
                 {submitting && <Spinner className="size-4 animate-spin" />}
                 Post to the feed

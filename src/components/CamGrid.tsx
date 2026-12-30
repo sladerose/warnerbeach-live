@@ -21,8 +21,8 @@ export function CamGrid({ children }: { children: React.ReactNode }) {
             aria-pressed={columns === n}
             className={`min-h-11 rounded-full border px-4 text-sm font-medium ${
               columns === n
-                ? "border-blue-200 bg-blue-50 text-blue-700"
-                : "border-zinc-200 bg-white text-zinc-600 hover:border-zinc-300"
+                ? "border-ocean/40 bg-ocean-tint text-ocean"
+                : "border-line bg-white text-muted hover:border-ocean/40"
             }`}
           >
             {n} across

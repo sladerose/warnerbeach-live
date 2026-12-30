@@ -24,32 +24,32 @@ export function InfoPage({
   groups: InfoGroup[];
 }) {
   return (
-    <main className="flex-1 bg-zinc-50 px-4 py-8 sm:px-8 sm:py-12">
-      <h1 className="text-3xl font-semibold tracking-tight text-zinc-900">{title}</h1>
-      <p className="mt-1 text-zinc-600">{intro}</p>
+    <main className="flex-1 bg-sand px-4 py-8 sm:px-8 sm:py-12">
+      <h1 className="text-3xl font-semibold tracking-tight text-ink">{title}</h1>
+      <p className="mt-1 text-muted">{intro}</p>
 
       <div className="mt-8 grid items-start gap-4 md:grid-cols-2 xl:grid-cols-3">
         {groups.map((group) => (
-          <section key={group.title} className="rounded-xl border border-zinc-200 bg-white p-4">
-            <h2 className="font-semibold text-zinc-900">{group.title}</h2>
+          <section key={group.title} className="rounded-2xl border border-line bg-white p-4">
+            <h2 className="font-semibold text-ink">{group.title}</h2>
             {group.warning && (
               <p className="mt-2 rounded-lg bg-amber-100 px-3 py-2 text-sm text-amber-800">
                 {group.warning}
               </p>
             )}
-            <ul className="mt-2 divide-y divide-zinc-100">
+            <ul className="mt-2 divide-y divide-line">
               {group.items.map((item) => {
                 // A value with no link of its own is a phone number.
                 const href = item.href ?? (item.value ? tel(item.value) : undefined);
                 const external = href?.startsWith("http");
                 const body = (
                   <>
-                    <span className="text-sm text-zinc-600">
+                    <span className="text-sm text-muted">
                       {item.name}
-                      {item.note && <span className="block text-xs text-zinc-500">{item.note}</span>}
+                      {item.note && <span className="block text-xs text-muted">{item.note}</span>}
                     </span>
                     {href && (
-                      <span className="shrink-0 text-right font-semibold text-blue-700">
+                      <span className="shrink-0 text-right font-semibold text-ocean">
                         {item.value ?? "Visit"}
                       </span>
                     )}
@@ -63,7 +63,7 @@ export function InfoPage({
                         href={href}
                         target={external ? "_blank" : undefined}
                         rel={external ? "noreferrer" : undefined}
-                        className={`${row} hover:text-blue-700`}
+                        className={`${row} hover:text-ocean`}
                       >
                         {body}
                       </a>
@@ -74,7 +74,7 @@ export function InfoPage({
                 );
               })}
             </ul>
-            <p className="mt-2 text-xs text-zinc-500">
+            <p className="mt-2 text-xs text-muted">
               Source:{" "}
               <a href={group.source.href} target="_blank" rel="noreferrer" className="underline">
                 {group.source.label}

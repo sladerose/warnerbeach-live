@@ -5,10 +5,10 @@ A real-time community feed for Warner Beach: events, missing pets, burst pipes, 
 ## Skill Routing
 
 - Stage: greenfield.
-- Style authority: locked. Clean minimalist (calm, editorial, off-white base, single blue accent, category-colored badges, Geist font). Do not switch to another taste skill for this project without the user asking again.
+- Style authority: coastal and bright, chosen by the user on 2026-12-30. Sand background, ocean teal primary, coral for actions, rounded cards with soft shadows, Bricolage Grotesque headings, Geist body, category-colored badges. Colour tokens live in `src/app/globals.css`; use them, not raw Tailwind palettes.
 - Theme: light only. No dark mode, no `prefers-color-scheme` handling, no `dark:` Tailwind variants anywhere in this app. Do not reintroduce it.
 - Map: Esri World Street Map tiles (colorful, roads/parks/water, no API key). Not a gray/minimal canvas style.
-- Layout: the home page (`/`) is a town hub with a section directory, urgent alerts and a live feed preview. The live page (`/live`) is map-first: its map fills the full viewport at all times; the report list is a collapsible overlay (sidebar on desktop, bottom sheet on mobile), not a fixed always-visible column.
+- Layout: the home page (`/`) is a photo-led welcome: urgent alerts, hero, latest reports, section cards, beach cam, community. The live page (`/live`) is map-first: its map fills the viewport and the report list is a collapsible overlay (sidebar on desktop, bottom sheet on mobile). Below `lg`, navigation is a bottom tab bar (`--tabbar`).
 - Content width: full-bleed, no max-width container, fills the whole browser window including ultra-wide monitors.
 - Motion & density: Moderate/balanced — new feed items animate in, hover states on cards, no aggressive scroll-jacking or scroll-triggered pinning.
 - Impeccable: Run /impeccable audit and /impeccable polish proactively at natural checkpoints (a section or view finished, before calling work done).

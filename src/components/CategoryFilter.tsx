@@ -25,8 +25,8 @@ export function CategoryFilter({
             aria-pressed={isActive}
             className={`flex min-h-11 items-center gap-1.5 rounded-full border px-3.5 py-2 text-sm font-medium shadow-sm backdrop-blur-md transition-colors ${
               isActive
-                ? "border-zinc-200 bg-white/95 text-zinc-700 hover:border-zinc-300"
-                : "border-zinc-100 bg-white/60 text-zinc-400 hover:border-zinc-200"
+                ? "border-line bg-white/95 text-ink hover:border-ocean/40"
+                : "border-line bg-white/60 text-muted hover:border-line"
             }`}
           >
             <span className={`size-2 rounded-full ${meta.dot} ${isActive ? "" : "opacity-40"}`} />

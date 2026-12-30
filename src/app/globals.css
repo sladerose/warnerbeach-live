@@ -2,21 +2,60 @@
 
 :root {
   color-scheme: light;
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Height of the phone tab bar, so content can stay clear of it. */
+  --tabbar: calc(4rem + env(safe-area-inset-bottom));
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --tabbar: 0px;
+  }
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-sand: #fbf6ec;
+  --color-sand-deep: #f3ead8;
+  --color-line: #eadfca;
+  --color-ink: #16323a;
+  --color-muted: #4f6368;
+  --color-ocean: #0b6e75;
+  --color-ocean-deep: #08555b;
+  --color-ocean-tint: #e0f1f0;
+  --color-coral: #b8432a;
+  --color-coral-deep: #9a3521;
+  --color-sunset: #f07a5a;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-bricolage);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background: var(--color-sand);
+  color: var(--color-ink);
   font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  padding-bottom: var(--tabbar);
+}
+
+::selection {
+  background: var(--color-sunset);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-ocean);
+  outline-offset: 2px;
+}
+
+/* Ocean disappears on dark surfaces. */
+.on-dark :focus-visible {
+  outline-color: #fff;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+  font-family: var(--font-display), var(--font-sans), Arial, sans-serif;
 }
 
 /* Leaflet's internal panes use z-index 200-700 with no stacking context of

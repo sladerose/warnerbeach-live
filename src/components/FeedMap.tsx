@@ -21,7 +21,7 @@ function categoryIcon(report: Report) {
 
 const draftIcon = L.divIcon({
   className: "",
-  html: `<span class="block size-5 rounded-full border-2 border-white bg-blue-600 shadow-lg"></span>`,
+  html: `<span class="block size-5 rounded-full border-2 border-white bg-coral shadow-lg"></span>`,
   iconSize: [20, 20],
   iconAnchor: [10, 10],
 });
@@ -111,7 +111,7 @@ export function FeedMap({
           <Popup>
             <p className="font-medium">{report.title}</p>
             {report.location_text && (
-              <p className="text-sm text-zinc-600">{report.location_text}</p>
+              <p className="text-sm text-muted">{report.location_text}</p>
             )}
           </Popup>
         </Marker>

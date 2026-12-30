@@ -22,10 +22,10 @@ export default async function SectionPage({ params }: PageProps<"/[section]">) {
   if (!section) notFound();
 
   return (
-    <main className="flex-1 bg-zinc-50 px-4 py-8 sm:px-8 sm:py-12">
-      <h1 className="text-3xl font-semibold tracking-tight text-zinc-900">{section.title}</h1>
-      <p className="mt-1 text-zinc-600">{section.summary}</p>
-      <p className="mt-6 rounded-xl border border-dashed border-zinc-300 bg-white p-6 text-sm text-zinc-600">
+    <main className="flex-1 bg-sand px-4 py-8 sm:px-8 sm:py-12">
+      <h1 className="text-3xl font-semibold tracking-tight text-ink">{section.title}</h1>
+      <p className="mt-1 text-muted">{section.summary}</p>
+      <p className="mt-6 rounded-2xl border border-dashed border-ocean/40 bg-white p-6 text-sm text-muted">
         This information is coming soon.
       </p>
     </main>

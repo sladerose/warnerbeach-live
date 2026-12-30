@@ -5,14 +5,14 @@ import { CAMS } from "@/lib/webcams";
 
 export const metadata: Metadata = { title: "Webcams | Warner Beach" };
 
-const CAPTION = "mt-2 text-sm text-zinc-600";
-const SOURCE = "font-medium text-blue-700 underline";
+const CAPTION = "mt-2 text-sm text-muted";
+const SOURCE = "font-medium text-ocean underline";
 
 export default function WebcamPage() {
   return (
-    <main className="flex-1 bg-zinc-50 px-4 py-8 sm:px-8 sm:py-12">
-      <h1 className="text-3xl font-semibold tracking-tight text-zinc-900">Webcams</h1>
-      <p className="mt-1 text-zinc-600">
+    <main className="flex-1 bg-sand px-4 py-8 sm:px-8 sm:py-12">
+      <h1 className="text-3xl font-semibold tracking-tight text-ink">Webcams</h1>
+      <p className="mt-1 text-muted">
         Beach cameras along the coast. None of them shows Warner Beach yet.
       </p>
 
@@ -30,7 +30,7 @@ export default function WebcamPage() {
               allow="autoplay; fullscreen"
               sandbox="allow-scripts allow-same-origin allow-presentation"
               referrerPolicy="strict-origin-when-cross-origin"
-              className="aspect-video w-full rounded-xl border border-zinc-200 bg-zinc-200"
+              className="aspect-video w-full rounded-2xl border border-line bg-sand-deep"
             />
             <p className={CAPTION}>
               <a href={cam.page} target="_blank" rel="noreferrer" className={SOURCE}>
